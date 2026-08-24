@@ -1,0 +1,13 @@
+﻿# [Otero Framework Private Data Isolation]
+.env
+.env.*
+*.env
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.pyc
+*.log
+*.db
+*.sqlite3
