@@ -1,0 +1,7 @@
+﻿patrones:
+  sql_injection: "(\b(select|union|insert|drop|delete|update)\b.*\b(from|into)\b)|(--)|(;.*--)"
+  xss: "(<script|javascript:|onerror=|onload=|alert\\()"
+  path_traversal: "(\\.\\./|\\.\\.\\)"
+  command_injection: "(\\|.*\\||;.*;|&\\s*&)"
+personalizados:
+  mi_regla: "mi_patron_personalizado"
